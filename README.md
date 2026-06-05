@@ -1,173 +1,67 @@
-<h1 align="center">Hi 👋, I'm Syed Khaja Nayab Rasool</h1>
+![header](https://capsule-render.vercel.app/api?type=waving&color=185FA5&height=300§ion=header&text=Syed%20Khaja%20Nayab%20Rasool&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20%7C%20Python%20%7C%20AI%20Developer%20%7C%20Open%20to%20Remote&descAlignY=55&descSize=16)
+# Syed Khaja Nayab Rasool
+**syedkhajanayabrasool89@gmail.com · Hyderabad, India · Open to remote**
 
-<h3 align="center">
-Software Developer | Java Developer | Python Developer | AI Enthusiast
-</h3>
-
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Software+Developer;Java+Developer;Python+Developer;Full+Stack+Developer;AI+%26+Computer+Vision+Enthusiast;Open+to+Work" />
-</p>
-
-<p align="center">
-<a href="https://syed-khaja123.github.io/">Portfolio</a> •
-<a href="mailto:syedkhajanayabrasool89@gmail.com">Email</a> •
-<a href="YOUR_LINKEDIN_URL">LinkedIn</a>
-</p>
+![Open to Work](https://img.shields.io/badge/Status-Open%20to%20Remote%20Roles-1D9E75?style=flat-square)
 
 ---
 
-# 💫 About Me
+## About
 
-🎓 Recent Graduate passionate about Software Development
-
-💻 Skilled in Java, Python, SQL, Web Development, and AI
-
-🚀 Building projects that solve real-world problems
-
-📚 Currently learning:
-- Spring Boot
-- Software Testing
-- System Design
-- Data Structures & Algorithms
-
-🎯 Goal:
-Become a Software Engineer and contribute to impactful products.
+I'm a software developer with a strong foundation in **Java and Python**, and a genuine interest in building things that actually work. My most recent project uses **YOLOv8 and computer vision** to detect road damage in real time — trained on custom data, not a tutorial clone. I write clean backend logic, understand databases beyond just `SELECT *`, and I'm methodical about debugging. Currently sharpening my **DSA and Spring Boot** skills as I look for my first full-time role.
 
 ---
 
-# 🛠 Tech Stack
+## Skills
 
-### Languages
-
-![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=openjdk)
-![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python)
-![SQL](https://img.shields.io/badge/SQL-green?style=for-the-badge)
-
-### Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-red?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
-
-### Backend
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-green?style=for-the-badge&logo=springboot)
-![Flask](https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask)
-
-### Database
-
-![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql)
-
-### AI & Computer Vision
-
-![YOLOv8](https://img.shields.io/badge/YOLOv8-purple?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OpenCV-white?style=for-the-badge&logo=opencv)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-red?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
-# 🚀 Featured Projects
+## Projects
 
-## 🛣 AI-Based Road Damage Detection
+### AI Road Damage Detector
+Trained a YOLOv8 model on a custom road surface dataset to detect cracks, potholes, and damage in real time. Built the full pipeline — data labeling, model training, and inference — not just a pre-trained wrapper. This was my most technically challenging project.
 
-✔ YOLOv8-based Road Damage Detection
+`Python` `YOLOv8` `OpenCV` `Custom Dataset` `Deep Learning`
 
-✔ Real-Time Object Detection
 
-✔ Deep Learning + Computer Vision
-
-✔ Trained on Custom Datasets
 
 ---
 
-## 🎮 GameHub
+### GameHub — Java Console App
+A multi-module Java console application with food ordering, movie ticket booking, mini-games, and a billing system with reward points. Built to practice OOP design, exception handling, and Collections in a real, structured project — not isolated exercises.
 
-A Java-based Console Application featuring:
+`Java` `OOP` `Collections` `Exception Handling`
 
-- Food Ordering
-- Movie Ticket Booking
-- Multiple Mini Games
-- Billing System
-- Reward Points
+
 
 ---
 
-## 🌐 Portfolio Website
+### Portfolio Website
+Personal portfolio with responsive design, project showcase, and contact section. Written in plain HTML, CSS, and JS — no framework, because I wanted to understand the fundamentals first.
 
-🔗 https://syed-khaja123.github.io/
+`HTML` `CSS` `JavaScript`
 
-Highlights:
-- Responsive Design
-- Modern UI
-- Project Showcase
-- Contact Section
+**→ [syed-khaja123.github.io](https://syed-khaja123.github.io/)**
 
 ---
 
-# 📈 GitHub Analytics
+## Currently Working On
 
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=syed-khaja123&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syed-khaja123&layout=compact&theme=tokyonight"/>
-
-</p>
+- **Spring Boot** — building a small REST API to get hands-on with real backend structure
+- **DSA** — daily LeetCode, focusing on arrays, strings, and recursion
+- Writing proper READMEs and documentation for existing projects
+- System Design basics — learning how production systems are actually built
 
 ---
 
-# 🔥 GitHub Streak
+## Contact
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=syed-khaja123&theme=tokyonight"/>
-</p>
-
----
-
-# 🏆 Achievements
-
-🏅 Built AI-powered Computer Vision Projects
-
-🏅 Developed Full-Stack Applications
-
-🏅 Consistently Learning DSA and Software Development
-
-🏅 Actively Expanding Open Source Contributions
+📧 [syedkhajanayabrasool89@gmail.com](mailto:syedkhajanayabrasool89@gmail.com)
+💼 [LinkedIn](https://www.linkedin.com/in/syed-khaja-nayab-rasool-6a5b37364)
+🌐 [Portfolio](https://syed-khaja123.github.io/)
 
 ---
 
-# 📚 Current Learning Journey
-
-```text
-☕ Java               ████████████████░░ 85%
-🐍 Python             ███████████████░░░ 80%
-🗄️ MySQL             ██████████████░░░░ 75%
-🍃 Spring Boot        █████████░░░░░░░░░ 45%
-🧩 Data Structures    ████████░░░░░░░░░░ 40%
-🤖 AI & YOLOv8        ████████░░░░░░░░░░ 40%
-```
-
----
-
-# 🤝 Let's Connect
-
-📧 Email:
-syedkhajanayabrasool89@gmail.com
-
-🌐 Portfolio:
-https://syed-khaja123.github.io/
-
-💼 LinkedIn:
-https://www.linkedin.com/in/syed-khaja-nayab-rasool-6a5b37364
-
----
-
-<p align="center">
-
-⭐ "Turning ideas into code and code into solutions."
-
-</p>
+*"I don't just write code. I try to understand why it works."*
