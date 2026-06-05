@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=FD5E53&height=300§ion=header&text=Syed%20Khaja%20Nayab%20Rasool&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20%7C%20Python%20%7C%20Software%20Developer%20%7C%20Open%20to%20Remote&descAlignY=55&descSize=16)
+![header](https://capsule-render.vercel.app/api?type=waving&color=00FF00&height=300§ion=header&text=Syed%20Khaja%20Nayab%20Rasool&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20%7C%20Python%20%7C%20Software%20Developer%20%7C%20Open%20to%20Remote&descAlignY=55&descSize=16)
 # Syed Khaja Nayab Rasool
 **syedkhajanayabrasool89@gmail.com · Hyderabad, India · Open to remote**
 
